@@ -1,0 +1,5 @@
+model,dataset,track,text_col,folds_run,n,pos,fold_auroc_mean,fold_auroc_sd,oof_auroc,oof_auroc_ci95,oof_auprc,oof_auprc_ci95,brier_raw,brier_platt,ece_raw,ece_platt,platt_applied,icu_auroc,icu_auprc,unk_rate_pct,max_tokens
+bi_biobert,p12_mortality,GENHPF,text_genhpf,"[0, 1, 2, 3, 4]",8000,1122,0.7613,0.0197,0.7534,"[0.7387, 0.7682]",0.3348,"[0.3083, 0.3635]",0.17763,0.10831,0.22092,0.01303,True,,,0.0,112
+bi_biobert,vitaldb_mortality,GENHPF,text_genhpf,"[0, 1, 2, 3, 4]",6318,52,0.6283,0.1114,0.5191,"[0.4472, 0.592]",0.0104,"[0.0066, 0.0177]",0.00821,0.00817,0.00635,0.00014,True,0.5377,0.0308,0.0,115
+bi_biobert,p12_aki,GENHPF,text_genhpf,"[0, 1, 2, 3, 4]",7648,1037,0.7588,0.0124,0.7543,"[0.7372, 0.7718]",0.3235,"[0.2969, 0.3518]",0.17278,0.10334,0.22771,0.00734,True,,,0.0,115
+bi_biobert,vitaldb_aki,GENHPF,text_genhpf,"[0, 1, 2, 3, 4]",4224,287,0.8018,0.0306,0.7908,"[0.7601, 0.8212]",0.3221,"[0.2714, 0.3844]",0.11971,0.05331,0.23699,0.004,True,0.7729,0.3349,0.0,117
